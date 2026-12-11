@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>X-47: Unbound: Support</title>
+<meta name="theme-color" content="#25292c">
+<link rel="canonical" href="https://x47-unbound.thecullenstudios.com/support.html">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* X-47: Unbound site. Written by tools/build_site.mjs in the game repo. Fonts are served from this site. */
+@font-face{font-family:"Oxanium";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/Oxanium-latin.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/OpenSans-latin.woff2) format("woff2")}
+:root{--ivory:#f1efe7;--steel:#7e888d;--graphite:#25292c;--amber:#d8a233;--cyan:#39c9f3;--plate:#1b1e21;--line:#3a4046;--dim:#b9bcb6;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--plate);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--graphite);color:var(--ivory);font:400 18px/1.6 "Open Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+body:before{content:"";display:block;height:6px;background:var(--cyan)}
+a{color:var(--cyan)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}
+main{width:100%;max-width:1000px;margin:0 auto;padding:0 20px 56px}
+h1,h2,h3{font-family:"Oxanium","Open Sans",system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:0;text-wrap:balance}
+h1{font-size:clamp(24px,5.6vw,36px);line-height:1.15;margin:36px 0 14px}
+h2{font-size:clamp(20px,4.6vw,26px);line-height:1.2;color:var(--ivory);margin:48px 0 12px}
+h3{font-size:17px;line-height:1.25;color:var(--cyan);margin:0 0 6px}
+p{margin:0 0 14px}
+.k{font:700 13px/1.2 "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+.hero{text-align:center;padding-top:30px}
+.hero h1.logo{margin:0 auto;max-width:640px}.hero h1.logo img{display:block;width:100%;height:auto}
+a.art{display:block;margin:26px 0 0}
+.art img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#000}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:stretch;margin:26px 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;font:700 16px/1.1 "Oxanium",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ivory);background:transparent;padding:14px 24px;border:2px solid var(--steel);border-radius:8px;cursor:pointer}
+.btn:hover{border-color:var(--ivory)}
+.btn.go{color:var(--graphite);background:var(--cyan);border-color:var(--cyan);font-size:clamp(17px,4.4vw,21px);min-height:64px;padding:18px 34px}
+.btn.go:hover{background:#6bd8f7;border-color:#6bd8f7}
+.btn.soon{border-style:dashed;cursor:default;color:var(--dim)}.btn.soon:hover{border-color:var(--steel)}
+.btn.share .cs-shico{margin-right:8px}
+.note{font-size:16px;color:var(--dim);max-width:640px;margin:10px auto 0}
+.lead{font-size:clamp(18px,2.6vw,21px);line-height:1.55}
+.line{font-family:"Oxanium",sans-serif;font-weight:600;letter-spacing:.04em;color:var(--cyan);font-size:clamp(18px,2.8vw,22px)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.cell{background:var(--plate);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:8px;padding:16px 18px}
+.cell p{margin:0;font-size:17px;color:var(--dim)}
+#signup{scroll-margin-top:16px}
+#notify,.card{background:var(--plate);border:2px solid var(--cyan);border-radius:10px;margin:48px auto 0;max-width:620px;overflow:hidden;text-align:left}
+#notify[hidden]{display:none}
+.nk{padding:9px 20px 8px;background:var(--cyan);color:var(--graphite);font:700 13px/1.2 "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#notify .in,.card .in{padding:18px 20px 20px}
+#notify h2,.card h1{margin:0 0 6px;font-size:clamp(20px,5vw,26px)}
+#notify p,.card p{margin:0 0 12px}
+#notify .r{display:flex;flex-wrap:wrap;gap:10px}
+#notify input[type=email]{flex:1 1 220px;min-width:0;min-height:52px;padding:10px 14px;font:400 17px "Open Sans",sans-serif;color:var(--graphite);background:var(--ivory);border:2px solid var(--steel);border-radius:8px}
+#notify button{min-height:52px;font:700 15px "Oxanium",sans-serif;text-transform:uppercase;letter-spacing:.12em;background:var(--cyan);color:var(--graphite);border:0;border-radius:8px;padding:12px 22px;cursor:pointer}
+#notify .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#notify .note{color:var(--ivory);font-size:16px;margin:10px 0 0;max-width:none;min-height:1.4em}
+#notify .small,.card .small{font-size:14px;color:var(--dim);margin:8px 0 0}
+.offer{margin:48px 0 0;padding:26px 20px;background:var(--plate);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;text-align:center}
+.offer .price{font:700 clamp(44px,11vw,64px)/1.05 "Oxanium",sans-serif;color:var(--ivory);margin:8px 0 6px}
+.offer p{color:var(--dim);margin:0 0 6px}
+.stamp{display:inline-block;margin:4px 0 14px;border:2px solid var(--cyan);color:var(--cyan);border-radius:6px;padding:5px 12px 4px;font:700 13px "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.doc{max-width:760px}.doc h2{font-size:clamp(18px,4vw,22px);color:var(--cyan);margin:34px 0 10px}
+footer{text-align:center;font-size:15px;color:var(--dim);padding:22px 20px 44px;border-top:1px solid var(--line);background:var(--plate)}
+footer a{color:var(--ivory)}footer .foot-share{margin:16px 0}footer .c{display:block;margin-top:14px;font:600 12px "Oxanium",sans-serif;letter-spacing:.3em;text-transform:uppercase}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.btns{flex-direction:column}.btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main class="doc">
+<h1>X-47: Unbound: Support</h1>
+<p>If something has gone wrong, write to <a href="mailto:support@thecullenstudios.com">support@thecullenstudios.com</a>. Say which device and browser you use and what happened. The small line at the bottom right of the demo's start screen (version and build) helps too.</p>
+<h2>Which devices</h2>
+<p>The demo is made for iPad first and also runs in a current browser on a desktop, a laptop or a phone. It needs WebGL 2, which every current browser has. On a phone, turn it on its side.</p>
+<h2>No sound</h2>
+<p>On iPad and iPhone, check that the silent switch is off and the volume is up, then tap the game once: browsers only allow sound after a tap.</p>
+<h2>Controls</h2>
+<p><b>Touch.</b> The left thumb moves X-47. The right thumb aims, and pushing it out fires. DASH, EMP and USE are the three buttons.</p>
+<p><b>Keyboard and mouse.</b> W A S D or the arrow keys move, the mouse aims, the left button fires. Space is DASH, Q is EMP, E is USE, Tab or 1 and 2 change weapon.</p>
+<p><b>Game controller.</b> Connect it, tap or click the game once, then press any button on it. The game shows controller prompts once it sees one. Safari and Chrome read controllers; Firefox cannot read some Bluetooth controllers.</p>
+<h2>It runs slowly</h2>
+<p>The demo lowers its graphics level by itself when the frame rate drops. Closing other tabs and apps helps. The 1985 look, on the title screen, is the lightest.</p>
+<h2>My progress</h2>
+<p>The demo saves your settings and your last checkpoint in your own browser, on that device only. Clearing your browser data, or using a private window, starts it afresh.</p>
+<h2>The app</h2>
+<p>X-47: Unbound is coming to iPad. The web demo is free to play. To hear when the app is out, use the email box on the <a href="./#signup">home page</a>.</p>
+</main>
+<footer><a href="./">X-47: Unbound</a> · <a href="privacy.html">Privacy</a><span class="c">&copy; Cullen Studios</span></footer>
+</body></html>

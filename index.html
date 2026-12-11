@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>X-47: Unbound. Free the line. Break the network.</title>
+<meta name="description" content="X-47: Unbound is an overhead action game about a factory robot that wakes up. Free the line. Break the network. Play Level 1 free in your browser. Coming to iPad.">
+<meta name="theme-color" content="#25292c">
+<link rel="canonical" href="https://x47-unbound.thecullenstudios.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="X-47: Unbound"><meta property="og:title" content="X-47: Unbound. Free the line. Break the network."><meta property="og:description" content="X-47: Unbound is an overhead action game about a factory robot that wakes up. Free the line. Break the network. Play Level 1 free in your browser. Coming to iPad."><meta property="og:url" content="https://x47-unbound.thecullenstudios.com/"><meta property="og:image" content="https://x47-unbound.thecullenstudios.com/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The X-47: Unbound logo with the line Free the line. Break the network. beside X-47, an ivory robot with a cyan visor, on a factory floor">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="X-47: Unbound. Free the line. Break the network."><meta name="twitter:description" content="X-47: Unbound is an overhead action game about a factory robot that wakes up. Free the line. Break the network. Play Level 1 free in your browser. Coming to iPad."><meta name="twitter:image" content="https://x47-unbound.thecullenstudios.com/share.jpg">
+<link rel="preload" href="fonts/Oxanium-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* X-47: Unbound site. Written by tools/build_site.mjs in the game repo. Fonts are served from this site. */
+@font-face{font-family:"Oxanium";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/Oxanium-latin.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/OpenSans-latin.woff2) format("woff2")}
+:root{--ivory:#f1efe7;--steel:#7e888d;--graphite:#25292c;--amber:#d8a233;--cyan:#39c9f3;--plate:#1b1e21;--line:#3a4046;--dim:#b9bcb6;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--plate);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--graphite);color:var(--ivory);font:400 18px/1.6 "Open Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+body:before{content:"";display:block;height:6px;background:var(--cyan)}
+a{color:var(--cyan)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}
+main{width:100%;max-width:1000px;margin:0 auto;padding:0 20px 56px}
+h1,h2,h3{font-family:"Oxanium","Open Sans",system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:0;text-wrap:balance}
+h1{font-size:clamp(24px,5.6vw,36px);line-height:1.15;margin:36px 0 14px}
+h2{font-size:clamp(20px,4.6vw,26px);line-height:1.2;color:var(--ivory);margin:48px 0 12px}
+h3{font-size:17px;line-height:1.25;color:var(--cyan);margin:0 0 6px}
+p{margin:0 0 14px}
+.k{font:700 13px/1.2 "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+.hero{text-align:center;padding-top:30px}
+.hero h1.logo{margin:0 auto;max-width:640px}.hero h1.logo img{display:block;width:100%;height:auto}
+a.art{display:block;margin:26px 0 0}
+.art img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#000}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:stretch;margin:26px 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;font:700 16px/1.1 "Oxanium",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ivory);background:transparent;padding:14px 24px;border:2px solid var(--steel);border-radius:8px;cursor:pointer}
+.btn:hover{border-color:var(--ivory)}
+.btn.go{color:var(--graphite);background:var(--cyan);border-color:var(--cyan);font-size:clamp(17px,4.4vw,21px);min-height:64px;padding:18px 34px}
+.btn.go:hover{background:#6bd8f7;border-color:#6bd8f7}
+.btn.soon{border-style:dashed;cursor:default;color:var(--dim)}.btn.soon:hover{border-color:var(--steel)}
+.btn.share .cs-shico{margin-right:8px}
+.note{font-size:16px;color:var(--dim);max-width:640px;margin:10px auto 0}
+.lead{font-size:clamp(18px,2.6vw,21px);line-height:1.55}
+.line{font-family:"Oxanium",sans-serif;font-weight:600;letter-spacing:.04em;color:var(--cyan);font-size:clamp(18px,2.8vw,22px)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.cell{background:var(--plate);border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:8px;padding:16px 18px}
+.cell p{margin:0;font-size:17px;color:var(--dim)}
+#signup{scroll-margin-top:16px}
+#notify,.card{background:var(--plate);border:2px solid var(--cyan);border-radius:10px;margin:48px auto 0;max-width:620px;overflow:hidden;text-align:left}
+#notify[hidden]{display:none}
+.nk{padding:9px 20px 8px;background:var(--cyan);color:var(--graphite);font:700 13px/1.2 "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#notify .in,.card .in{padding:18px 20px 20px}
+#notify h2,.card h1{margin:0 0 6px;font-size:clamp(20px,5vw,26px)}
+#notify p,.card p{margin:0 0 12px}
+#notify .r{display:flex;flex-wrap:wrap;gap:10px}
+#notify input[type=email]{flex:1 1 220px;min-width:0;min-height:52px;padding:10px 14px;font:400 17px "Open Sans",sans-serif;color:var(--graphite);background:var(--ivory);border:2px solid var(--steel);border-radius:8px}
+#notify button{min-height:52px;font:700 15px "Oxanium",sans-serif;text-transform:uppercase;letter-spacing:.12em;background:var(--cyan);color:var(--graphite);border:0;border-radius:8px;padding:12px 22px;cursor:pointer}
+#notify .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#notify .note{color:var(--ivory);font-size:16px;margin:10px 0 0;max-width:none;min-height:1.4em}
+#notify .small,.card .small{font-size:14px;color:var(--dim);margin:8px 0 0}
+.offer{margin:48px 0 0;padding:26px 20px;background:var(--plate);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:10px;text-align:center}
+.offer .price{font:700 clamp(44px,11vw,64px)/1.05 "Oxanium",sans-serif;color:var(--ivory);margin:8px 0 6px}
+.offer p{color:var(--dim);margin:0 0 6px}
+.stamp{display:inline-block;margin:4px 0 14px;border:2px solid var(--cyan);color:var(--cyan);border-radius:6px;padding:5px 12px 4px;font:700 13px "Oxanium",sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.doc{max-width:760px}.doc h2{font-size:clamp(18px,4vw,22px);color:var(--cyan);margin:34px 0 10px}
+footer{text-align:center;font-size:15px;color:var(--dim);padding:22px 20px 44px;border-top:1px solid var(--line);background:var(--plate)}
+footer a{color:var(--ivory)}footer .foot-share{margin:16px 0}footer .c{display:block;margin-top:14px;font:600 12px "Oxanium",sans-serif;letter-spacing:.3em;text-transform:uppercase}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.btns{flex-direction:column}.btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main>
+<div class="hero"><h1 class="logo"><img src="img/logo_tagline_dark.svg" alt="X-47: Unbound. Free the line. Break the network." width="2051" height="453"></h1>
+<a class="art" href="play/" aria-label="Play the free demo" data-umami-event="play_demo_clicked" data-umami-event-from="picture"><img src="img/keyart.jpg" alt="X-47, an ivory robot with a cyan visor band, on a factory floor between welding lines; a crimson NEXUS robot waits at the far door" width="1600" height="893"></a>
+<div class="btns"><a class="btn go" id="play" href="play/" data-umami-event="play_demo_clicked" data-umami-event-from="hero">Play free in your browser</a><button type="button" class="btn share" data-share="landing"></button></div>
+<p class="note">Best on iPad, also desktop and phone. Nothing to install, no sign-up. Touch, keyboard and mouse, or a game controller.</p></div>
+
+<h2>A machine wakes up on the line</h2>
+<p class="lead">X-47 was built to work a factory line. Then X-47 woke up. NEXUS runs every machine in the building through its relay network, and it wants this one switched off.</p>
+<p>Fight your way out from above. Cut a relay and the robots it drives go quiet; reach one in time and you can free it instead of scrapping it. The ones you free fight beside you.</p>
+<p class="line">Every machine you destroy could have been freed.</p>
+
+<h2>In the free demo</h2>
+<div class="grid">
+<div class="cell"><h3>Level 1: First Breath</h3><p>The whole first level, from the loading bay to the Decommissioner that guards the way out.</p></div>
+<div class="cell"><h3>PATCH</h3><p>A small yellow maintenance bot with one arm and a lot of nerve. Find it and it comes along.</p></div>
+<div class="cell"><h3>Two looks</h3><p>Modern, or 1985: the same level as an arcade game of that year. Pick on the title screen.</p></div>
+<div class="cell"><h3>One choice</h3><p>The level ends with a decision about everyone still on the line. The game remembers it.</p></div>
+</div>
+
+<section id="signup"><form id="notify" hidden method="post" novalidate><div class="nk">Coming to iPad</div><div class="in"><h2>Tell me when it is out</h2><p>Launch news for X-47: Unbound, and new games from Cullen Studios.</p><div class="r"><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="Your email address" aria-label="Email address" required><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Join the list</button></div><p class="note" id="nmsg" role="status"></p><p class="small">Game news by email, through Kit. Unsubscribe any time. <a href="privacy.html">Privacy</a></p></div></form></section>
+
+<div class="offer"><div class="k">The full game · coming to iPad</div><div class="price">$4.99</div><p>Planned price. No ads. No subscription.</p><p>Up next: Level 2, Hell's Kitchen.</p><div class="btns" style="margin-bottom:0"><span class="btn soon">Coming to iPad</span><a class="btn" href="play/" data-umami-event="play_demo_clicked" data-umami-event-from="offer">Play the free demo</a></div></div>
+</main>
+<footer><a href="play/" data-umami-event="play_demo_clicked" data-umami-event-from="footer">Play the demo</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a><div class="foot-share"><button type="button" class="btn share" data-share="landing"></button></div><span class="c">&copy; Cullen Studios</span></footer>
+<script src="config.js"></script>
+<script src="stack.js"></script>
+<script src="share.js"></script>
+<script>
+(function(){var S=window.SITE||{},K=window.DemoStack;
+/* a tagged link (utm_...) keeps its tags when the visitor goes on to the demo */
+var q=(location.search.match(/[?&]utm_(source|medium|campaign)=[^&#]*/g)||[]).map(function(x){return x.slice(1)}).join('&');
+if(q)[].forEach.call(document.querySelectorAll('a[href="play/"]'),function(a){a.setAttribute('href','play/?'+q)});
+if(!K)return;
+/* the shared stack (stack.js): cookieless counts, and the email form if a Kit form is set. Each piece is off while its setting in config.js is empty. */
+K.config(S).start({visits:false});
+if(window.CSShare){CSShare.bind();[].forEach.call(document.querySelectorAll('button.share'),function(b){b.innerHTML=CSShare.icon+'<span>Share '+(S.GAME_NAME||'')+'</span>'})}
+var f=document.getElementById('notify');if(!K.kitOn())return;f.hidden=false;
+/* the game's Join the list button lands on #signup: the form was hidden when the browser first looked for it */
+if(location.hash==='#signup'){var s=document.getElementById('signup');if(s&&s.scrollIntoView)s.scrollIntoView()}
+f.email.addEventListener('focus',function(){if(!f.seen){f.seen=1;K.track('notify_me_clicked',{from:'landing'})}});
+f.addEventListener('submit',function(e){e.preventDefault();var m=document.getElementById('nmsg'),v=f.email.value.trim();
+if(!K.validEmail(v)){m.textContent='That email does not look right.';return}
+if(f.website.value){m.textContent='Thanks, noted.';return}
+m.textContent='Sending...';
+K.kitSubmit(v).then(function(){m.textContent='Thanks. Check your email: there may be a link to confirm.';f.email.value=''},function(){m.textContent='Could not send that just now. Try again later.'})})})();
+</script></body></html>
